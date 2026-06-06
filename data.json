@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "task": "Go to gym",
+        "priority": "High"
+    },
+    {
+        "id": 2,
+        "task": "Read a book",
+        "priority": "Low"
+    },
+    {
+        "id": 3,
+        "task": "Go to market",
+        "priority": "Medium"
+    },
+    {
+        "id": 4,
+        "task": "Study ReactJS",
+        "priority": "High"
+    },
+    {
+        "id": 5,
+        "task": "Play football",
+        "priority": "Low"
+    }
+]
